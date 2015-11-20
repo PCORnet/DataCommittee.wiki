@@ -6,6 +6,8 @@ The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Proje
 
 ## Code contribution
 
+CIRD [https://github.com/UTHSCSA-CIRD/]
+
 Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/):
  - on github:
    - [hms-dbmi/i2b2-to-PCORNET-CDM](https://github.com/hms-dbmi/i2b2-to-PCORNET-CDM)
