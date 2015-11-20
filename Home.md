@@ -6,7 +6,7 @@ The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Proje
 
 ## Code contribution
 
-CIRD [https://github.com/UTHSCSA-CIRD/]
+[Clinical Informatics Research Division](https://github.com/UTHSCSA-CIRD/) (GPC site at UT Health Science Center at San Antonio):
 
 Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/):
  - on github:
