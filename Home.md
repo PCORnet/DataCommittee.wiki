@@ -1,15 +1,17 @@
-Prior initial thoughts are here:
-https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee
-
-Data Governance thoughts
+The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
 
 
-Code contribution
+## Data Governance thoughts
 
 
-Analytics
+## Code contribution
 
-Crossover with CTSA
-http://clinfowiki.org/wiki/index.php/CIDR
 
+## Analytics
+
+##Crossover with CTSA
+
+Note efforts toward [CIDR][] collaboration starting July 2012.
+
+[CIDR]: http://clinfowiki.org/wiki/index.php/CIDR
 
