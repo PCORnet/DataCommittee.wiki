@@ -6,12 +6,6 @@ The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Proje
 
 ## Code contribution
 
-[Clinical Informatics Research Division](https://github.com/UTHSCSA-CIRD/) (GPC site at UT Health Science Center at San Antonio):
- - on github:
-   - [Cohort characterization by finding over and under represented facts](https://github.com/UTHSCSA-CIRD/chinotype)
-   - [Post-processing DataBuilder output to create a single, flat table representing visits as time-series-- i.e. one row per patient-date and one (or more) column/s per variable](https://github.com/UTHSCSA-CIRD/datafinisher)
-   - [Various methods for finding a control cohort given a disease cohort](https://github.com/UTHSCSA-CIRD/Rcasematch)
-
 Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/):
  - on github:
    - [hms-dbmi/i2b2-to-PCORNET-CDM](https://github.com/hms-dbmi/i2b2-to-PCORNET-CDM)
@@ -26,6 +20,12 @@ Related work:
  - [gpcnetwork/bc_qa](https://bitbucket.org/gpcnetwork/bc_qa/) - GPC Breast Cancer Data Quality Reporting
  - [portaquery](https://bitbucket.org/gpcnetwork/portaquery) -- migrate an query between i2b2 sites
  - [DECOY](https://github.com/PCORnet/DECOY) - Data Entrepreneur Clinical Observables Yardstick *toward a clinical equivalent to DeSYN PUF Files'' 
+
+[Clinical Informatics Research Division](https://github.com/UTHSCSA-CIRD/) (GPC site at UT Health Science Center at San Antonio):
+ - on github:
+   - [Cohort characterization by finding over and under represented facts](https://github.com/UTHSCSA-CIRD/chinotype)
+   - [Post-processing DataBuilder output to create a single, flat table representing visits as time-series-- i.e. one row per patient-date and one (or more) column/s per variable](https://github.com/UTHSCSA-CIRD/datafinisher)
+   - [Various methods for finding a control cohort given a disease cohort](https://github.com/UTHSCSA-CIRD/Rcasematch)
 
 ## Analytics
 
