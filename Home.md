@@ -7,6 +7,10 @@ The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Proje
 ## Code contribution
 
 [Clinical Informatics Research Division](https://github.com/UTHSCSA-CIRD/) (GPC site at UT Health Science Center at San Antonio):
+ - on github:
+   - [Cohort characterization by finding over and under represented facts](https://github.com/UTHSCSA-CIRD/chinotype)
+   - [Post-processing DataBuilder output to create a single, flat table with one row per patient-date and one (or more) column/s per variable](https://github.com/UTHSCSA-CIRD/datafinisher)
+   - [Various methods for finding a control cohort given a disease cohort](https://github.com/UTHSCSA-CIRD/Rcasematch)
 
 Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/):
  - on github:
