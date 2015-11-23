@@ -3,6 +3,8 @@ The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Proje
 
 ## Data Governance thoughts
 
+ - [GPC ticket #26](https://informatics.gpcnetwork.org/trac/Project/ticket/26) - de-identification of dates in GPC shared datasets: date shifting? by how much?
+
 
 ## Code contribution
 
