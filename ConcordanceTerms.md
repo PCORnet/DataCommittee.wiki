@@ -6,6 +6,7 @@
     - CTSA, ACTS?
     - ODHSI?
   - architecture: OWL? schema.org?
+    - relevant research: [Jos D. and co 2015 JBMI](http://www.j-biomed-inform.com/article/S1532-0464%2815%2900231-2/abstract)
   - use semantic mediawiki?
     - notes in [Dan's health data collaboration bookmarks](https://www.diigo.com/user/dckc-madmode/collaboration%20health%20data?sort=updated)
 
