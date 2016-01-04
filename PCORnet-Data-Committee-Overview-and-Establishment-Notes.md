@@ -19,7 +19,9 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Creating workgroups when necessary
   - Guidelines for engaging with the Executive Committee
 - Select two patient committee members as we didn't receive any on initial nomination process.  
-- Assess current Data Strategy
+- Assess current Data Strategy Implementation
+  - Timeline for Development and Deployment
+  - Timeliness, affordability, scalability at Operation
 - Foster Data **Community** via PCORnet
   - Determine placement and participation of PCORnet data infrastructure in larger context and communities
   - NIH/NCATS/CTSA
