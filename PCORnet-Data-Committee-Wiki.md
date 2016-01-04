@@ -1,4 +1,4 @@
-Entering phase 2 of funding, PCORnet has established a [Governance Structure](http://pcornet.org/about-pcornet/how-pcornet-is-organized/) that includes 3 main committees: Data, Research, and Engagement for the network.
+Entering phase 2 of funding, PCORnet has established a [Governance Structure](http://pcornet.org/about-pcornet/how-pcornet-is-organized/) that includes 3 main committees: Data, Research, and Engagement for the network.  PCORnet's website contains further details on [Governance Policies](http://pcornet.org/wp-content/uploads/2015/12/PCORnet-Governance-Policies-final.pdf) and the descriptions provided to the committee chairs are provided here:
 
 ## Data Committee Chair Guidance from PCORI
 The following are notes from the PCORnet policy documents and introductory materials from PCOR distributed November 14, 2015.
