@@ -4,6 +4,9 @@ Entering phase 2 of funding, PCORnet has established a Governance Structure outl
 
 Initial Committee and Committee Chair tasks are 
 - Developing the Committee Charter
+- Develop Committee processes including:
+  - Establishing a meeting schedule
+  
 
 
 
