@@ -13,19 +13,18 @@ PCORnet's website contains further details on [Governance Policies](http://pcorn
 ### Initial tasks
 In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, and further instruction of PCORI:
 
-- Developing the Committee Charter in coordination with the other chairs.
-- Develop Committee processes including:
+- Developing the Committee Charter in coordination with the other chairs and:
   - Establishing a meeting schedule
   - Developing an email distribution list
   - Creating workgroups when necessary
   - Guidelines for engaging with the Executive Committee
 - Select two patient committee members as we didn't receive any on initial nomination process.  
-
-
-
-The Data Committee Chair will serve as the Chair of the PCORnet Data Committee. The role of the Data Committee, as defined in the PCORnet Governance Policies is to:
-- Oversee PCORnet’s data network which is managed by the Coordinating Center
-- Stimulate informatics and research data innovations that advance the goals of PCORnet
+- Assess current Data Strategy
+- Foster Data **Community** via PCORnet
+  - Determine placement and participation of PCORnet data infrastructure in larger context and communities
+  - NIH/NCATS/CTSA
+  - Surveillance: OMOP IMEDS Sentinel
+- Establish Data Governance to enable PCORnet to meet the varied uses required by members and pending protocols.  
 
 Other activities may include:
 - Identify high priority data domains for inclusion in the data network
@@ -34,9 +33,6 @@ Other activities may include:
 - Monitor data quality of the DRN (will require regular reporting from the CC)
 - Monitor the use of the PopMedNet Query Tool in collaboration with the CC
 - Develop and oversee processes for requesting access to the DRN query tool in collaboration with the CC
-
-
-
 
 
 The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
