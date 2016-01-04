@@ -1,6 +1,6 @@
 Entering phase 2 of funding, PCORnet has established a Governance Structure outlined here: http://pcornet.org/about-pcornet/how-pcornet-is-organized/ that includes 3 main committees: Data, Research, and Engagement for the network.
 
-## Data Committee Chair Guidance from PCORI
+# Data Committee Chair Guidance from PCORI
 The following are notes from the PCORnet policy documents and introductory materials from PCOR distributed November 14, 2015.
 
 "The Data Committee oversees PCORnet’s data network, advancing informatics and research data innovations that support PCORnet’s goals."
