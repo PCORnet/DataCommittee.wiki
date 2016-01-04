@@ -1,3 +1,9 @@
+Entering phase 2 of funding, PCORnet has established a Governance Structure outlined here: http://pcornet.org/about-pcornet/how-pcornet-is-organized/ that includes 3 main committees: Data, Research, and Engagement for the network.
+
+"The Data Committee oversees PCORnet’s data network, advancing informatics and research data innovations that support PCORnet’s goals."
+
+
+
 The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
 
 
