@@ -8,7 +8,18 @@ PCORnet's website contains further details on [Governance Policies](http://pcorn
 - [[Overview of PCORnet Committee Composition]]
 - [[Descriptions of the PCORnet Committee Chair Positions]]
 
-Initial tasks
+### Initial tasks
+The Data Committee Chair will serve as the Chair of the PCORnet Data Committee. The role of the Data Committee, as defined in the PCORnet Governance Policies is to:
+- Oversee PCORnet’s data network which is managed by the Coordinating Center
+- Stimulate informatics and research data innovations that advance the goals of PCORnet
+
+Other activities may include:
+- Identify high priority data domains for inclusion in the data network
+- Develop and propose annual updates of the Common Data Model
+- Develop and propose optional modules to the Common Data Model
+- Monitor data quality of the DRN (will require regular reporting from the CC)
+- Monitor the use of the PopMedNet Query Tool in collaboration with the CC
+- Develop and oversee processes for requesting access to the DRN query tool in collaboration with the CC
 
 
 
