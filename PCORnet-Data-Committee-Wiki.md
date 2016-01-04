@@ -2,6 +2,10 @@ Entering phase 2 of funding, PCORnet has established a Governance Structure outl
 
 "The Data Committee oversees PCORnet’s data network, advancing informatics and research data innovations that support PCORnet’s goals."
 
+Initial Committee and Committee Chair tasks are 
+- Developing the Committee Charter
+
+
 
 
 The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
