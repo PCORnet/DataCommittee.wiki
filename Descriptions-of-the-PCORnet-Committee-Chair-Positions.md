@@ -34,3 +34,48 @@ The Immediate tasks for the Data Committee Chair are to lead the formation of th
 - Plan activities for 2016
 - Implement activities cooperatively with the PCORnet Coordinating Center
 
+**Engagement Committee Chair**
+
+The Engagement Committee Chair will serve as the Chair of the PCORnet Engagement Committee. The role of the Engagement Committee, as defined in the PCORnet Governance Policies is to:
+- Design, continuously improve, and oversee PCORnet’s system of engagement of patients, clinicians, research, health systems leaders, industry, regulators, and other stakeholders.
+- Review and make recommendation to the PCORnet Council for approval of Network engagement policies and standard operating procedures.
+
+Key requirements for the Chair position:
+- Leader in engaging patients, communities, researchers and stakeholders in research
+- Demonstrated understanding of clinical research
+- Ability to work cooperatively with multiple stakeholders with varying perspectives
+- Track record of ability to implement complex multi-stakeholder-driven recommendations
+- Commitment to PCORnet’s success as a national research network
+
+The Immediate tasks for the Engagement Committee Chair are to lead the formation of the Committee by selecting up to 10 members, lead the development of the Engagement Committee Charter, and to obtain PCORnet Council approval of the charter by mid-February. Three members of the Committee must be patients and other stakeholders must also be represented. The members must be drawn from voting members of the PCORnet Council of their designees. The overall duties of the Chair are to:
+- Convene and lead the Engagement Committee
+- Develop Work Groups as needed
+- Participate on the Executive Committee as a non-voting member
+- Coordinate Committee activities with Executive Committee and other Committees
+- Plan activities for 2016
+- Implement activities cooperatively with the PCORnet Coordinating Center
+
+**Research Committee Chair**
+
+The Research Committee Chair will serve as the Chair of the PCORnet Research Committee. The role of the Research Committee, as defined in the PCORnet Governance Policies is to:
+- Design, continuously improve, and oversee PCORnet’s research activities including generating and prioritizing research concepts, ensuring research quality, and developing research partnerships
+- Determine whether to assign PCORnet study designation to individual projects when principal investigators request such designation
+
+Key requirements for the Chair position:
+- Recognized national leader in one of the following areas:
+  - Health services or clinical research
+  - Epidemiology with expert knowledge in other areas
+  - Community-engaged research
+  - Bioethicist with considerable empirical experience
+- Ability to work cooperatively with multiple stakeholders with varying perspectives
+- Track record of ability to implement complex multi-stakeholder-driven recommendations
+- Commitment to PCORnet’s success as a national research network
+
+The Immediate tasks for the Research Committee Chair are to lead the formation of the Committee by selecting up to 10 members, lead the development of the Research Committee Charter, and to obtain PCORnet Council approval of the charter by mid-February. At least two of the members will be patients. The members must be drawn from voting members of the PCORnet Council of their designees. The overall duties of the Chair are to:
+- Convene and lead the Research Committee
+- Develop Work Groups as needed
+- Participate on the Executive Committee as a non-voting member
+- Coordinate Committee activities with Executive Committee and other Committees
+- Plan activities for 2016
+- Implement activities cooperatively with the PCORnet Coordinating Center
+
