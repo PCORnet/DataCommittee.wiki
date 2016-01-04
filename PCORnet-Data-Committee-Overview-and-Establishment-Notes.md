@@ -9,6 +9,14 @@ PCORnet's website contains further details on [Governance Policies](http://pcorn
 - [[Descriptions of the PCORnet Committee Chair Positions]]
 
 ### Initial tasks
+- Developing the Committee Charter
+- Develop Committee processes including:
+  - Establishing a meeting schedule
+  - Developing an email distribution list
+  - Creating workgroups when necessary
+  - Guidelines for engaging with the Executive Committee
+- Identify and lead the formation of each respective Committee
+
 The Data Committee Chair will serve as the Chair of the PCORnet Data Committee. The role of the Data Committee, as defined in the PCORnet Governance Policies is to:
 - Oversee PCORnet’s data network which is managed by the Coordinating Center
 - Stimulate informatics and research data innovations that advance the goals of PCORnet
