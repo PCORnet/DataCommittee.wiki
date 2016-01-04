@@ -5,36 +5,6 @@ The following are notes from the PCORnet policy documents and introductory mater
 
 "The Data Committee oversees PCORnet’s data network, advancing informatics and research data innovations that support PCORnet’s goals."
 
-Initial Committee and Committee Chair tasks are 
-- Developing the Committee Charter
-- Develop Committee processes including:
-  - Establishing a meeting schedule
-  - Developing and email distribution list
-  - Creating workgroups when necessary
-  - Guidelines for engaging with the Executive Committee
-- Identify and lead the formation of each respective Committee
-
-Data Committee Composition
-- Has 10 members in addition to the chairs
-- At least 2 members are patients
-- Length of term for Chair: 2-year term, renewable for one additional term
-- Length of term for members: TBD
-
-Data Committee activities may include:
-- Identify high priority data domains for inclusion in the data network
-- Develop and propose annual updates of the Common Data Model
-- Develop and propose optional modules to the Common Data Model
-- Monitor data quality of the DRN (will require regular reporting from the CC)
-- Monitor the use of the PopMedNet Query Tool in collaboration with the CC
-- Develop and oversee processes for requesting access to the DRN query tool in collaboration with the CC
-  
-The Immediate tasks for the Data Committee Chair are to lead the formation of the Committee by selecting up to 10 members, lead the development of the Data Committee Charter, and to obtain PCORnet Council approval of the charter by mid-February. At least two of the members will be patients. The members must be drawn from voting members of the PCORnet Council of their designees. The overall duties of the Chair are to:
-- Convene and lead the Data Committee
-- Develop Work Groups as needed
-- Participate on the Executive Committee as a non-voting member
-- Coordinate Committee activities with Executive Committee and other Committees
-- Plan activities for 2016
-- Implement activities cooperatively with the PCORnet Coordinating Center
 
 
 
