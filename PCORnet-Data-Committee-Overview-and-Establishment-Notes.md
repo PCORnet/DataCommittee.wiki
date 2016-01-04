@@ -8,6 +8,12 @@ PCORnet's website contains further details on [Governance Policies](http://pcorn
 - [[Overview of PCORnet Committee Composition]]
 - [[Descriptions of the PCORnet Committee Chair Positions]]
 
+Initial tasks
+
+
+
+
+
 The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
 
 
