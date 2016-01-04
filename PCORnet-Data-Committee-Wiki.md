@@ -3,13 +3,10 @@ Entering phase 2 of funding, PCORnet has established a [Governance Structure](ht
 "The Data Committee oversees PCORnet’s data network, advancing informatics and research data innovations that support PCORnet’s goals."
 
 PCORnet's website contains further details on [Governance Policies](http://pcornet.org/wp-content/uploads/2015/12/PCORnet-Governance-Policies-final.pdf) and the descriptions provided to the committee chairs were provided by PCORI on November 14, 2015:
-    [Description of the PCORnet Committees]
-    [Descriptions of the PCORnet Committee Chair Positions]
-    [Overview of Committee Chair Roles and Responsibilities]
-    [Overview of PCORnet Committee Composition]
-
-
-
+- [[Description of the PCORnet Committees]]
+- [[Descriptions of the PCORnet Committee Chair Positions]]
+- [[Overview of Committee Chair Roles and Responsibilities]]
+- [[Overview of PCORnet Committee Composition]]
 
 The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
 
