@@ -1,3 +1,5 @@
+Outlined by Russ Waitman, Data Committee Chair
+
 Entering phase 2 of funding, PCORnet has established a [Governance Structure](http://pcornet.org/about-pcornet/how-pcornet-is-organized/) that includes 3 main committees: Data, Research, and Engagement for the network.  
 
 "The Data Committee oversees PCORnet’s data network, advancing informatics and research data innovations that support PCORnet’s goals."
@@ -9,13 +11,17 @@ PCORnet's website contains further details on [Governance Policies](http://pcorn
 - [[Descriptions of the PCORnet Committee Chair Positions]]
 
 ### Initial tasks
-- Developing the Committee Charter
+In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, and further instruction of PCORI:
+
+- Developing the Committee Charter in coordination with the other chairs.
 - Develop Committee processes including:
   - Establishing a meeting schedule
   - Developing an email distribution list
   - Creating workgroups when necessary
   - Guidelines for engaging with the Executive Committee
-- Identify and lead the formation of each respective Committee
+- Select two patient committee members as we didn't receive any on initial nomination process.  
+
+
 
 The Data Committee Chair will serve as the Chair of the PCORnet Data Committee. The role of the Data Committee, as defined in the PCORnet Governance Policies is to:
 - Oversee PCORnet’s data network which is managed by the Coordinating Center
