@@ -1,0 +1,13 @@
+# Living Committee Charter and Data Infrastructure Oversight Process
+
+to be developed in coordination with [[the other Committees|Description-of-the-PCORnet-Committees]] and Coordinating Center that:
+
+
+  - Establishes a meeting schedule 
+    - In person semi annual.  Would be good to get a date soon and location 
+    - Webinars every two weeks initially, moving to monthly 
+  - Develops an email distribution list and internet forums to increase transparency and promote PCORnet innovations
+  - Creates workgroups when necessary 
+  - Works with other committees to identify cross cutting topics and delineate responsibilities
+  - Defines Specific Aims, Objectives, Milestones and Metrics 
+  - Establish key data liaisons with relevant PCORnet stakeholders (eg. ONC, FDA, Payors) 
