@@ -26,7 +26,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Leslie Curtis (CC) and seeking other non-voting liaisons (eg. Jamie Skipper at the Office of the National Coordinator: ONC)
 
 
-- Develop a Living Committee Charter and Data Infrastructure Oversight Process in coordination with the other Committees and Coordinating Center that:
+- Develop a Living Committee [[Charter]] and Data Infrastructure Oversight Process in coordination with the other Committees and Coordinating Center that:
   - Establishes a meeting schedule 
     - In person semi annual.  Would be good to get a date soon and location 
     - Webinars every two weeks initially, moving to monthly 
