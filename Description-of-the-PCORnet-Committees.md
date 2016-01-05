@@ -1,4 +1,4 @@
-**PCORnet Council and Committee Chairs** (Section 1.1.2.2, PCORnet Governance Policy)
+**PCORnet Council and Committee Chairs** (Section 1.1.2.2, [PCORnet Governance Policy](http://pcornet.org/wp-content/uploads/2015/12/PCORnet-Governance-Policies-final.pdf))
 The Chairs of the PCORnet Council and its Committees will be elected by the PCORnet Council. The Chairs will serve two-year terms, renewable for one additional term.
 
 **Engagement Committee** (Section 1.1.5, PCORnet Governance Policy)
