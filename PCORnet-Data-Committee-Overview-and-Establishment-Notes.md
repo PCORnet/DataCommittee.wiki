@@ -27,9 +27,12 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Timeliness, affordability, scalability at Operation
 
 - Establish Data Governance and Institutional Agreements to enable all the Use Cases needed for PCORnet to maximize sustainability and advance comparative effectiveness research
-  - DRN operation
+  - DRN operation, specifically: 
+    - "Develop and oversee processes for requesting access to the DRN query tool in collaboration with the CC" (PCORI guidance to the committee)
+    - "Monitor the use of the PopMedNet Query Tool in collaboration with the CC" (PCORI guidance to the committee)
   - PPRN <-> CDRN exchange
   - Shipping Data
+
 
 - Adjust development methodology
 
@@ -37,7 +40,13 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Determine placement and participation of PCORnet data infrastructure in larger context and communities
   - NIH/NCATS/CTSA
   - Surveillance: OMOP IMEDS Sentinel
-- Establish Data Governance to enable PCORnet to meet the varied uses required by members and pending protocols.  
+
+Other activities may include:
+- Identify high priority data domains for inclusion in the data network
+- Develop and propose annual updates of the Common Data Model
+- Develop and propose optional modules to the Common Data Model
+- Monitor data quality of the DRN (will require regular reporting from the CC)
+
 
 - Information Security
 
@@ -45,13 +54,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
 
 
 
-Other activities may include:
-- Identify high priority data domains for inclusion in the data network
-- Develop and propose annual updates of the Common Data Model
-- Develop and propose optional modules to the Common Data Model
-- Monitor data quality of the DRN (will require regular reporting from the CC)
-- Monitor the use of the PopMedNet Query Tool in collaboration with the CC
-- Develop and oversee processes for requesting access to the DRN query tool in collaboration with the CC
+
 
 
 The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
