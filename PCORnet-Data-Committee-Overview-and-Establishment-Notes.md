@@ -40,12 +40,12 @@ Other activities may include:
 The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
 
 
-## Data Governance thoughts
+### Data Governance thoughts
 
  - [GPC ticket #26](https://informatics.gpcnetwork.org/trac/Project/ticket/26) - de-identification of dates in GPC shared datasets: date shifting? by how much?
 
 
-## Code contribution
+### Code contribution
 
 Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/):
  - on github:
