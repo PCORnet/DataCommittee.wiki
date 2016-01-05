@@ -16,4 +16,6 @@ to be developed in coordination with [[the other Committees|Description-of-the-P
     - *issue? process (perhaps just suggestions) on work group creation*
   - Works with other committees to identify cross cutting topics and delineate responsibilities
   - Defines Specific Aims, Objectives, [Milestones](../../milestones) and Metrics 
-  - Establish key data liaisons with relevant PCORnet stakeholders (eg. ONC, FDA, Payors) 
+  - Establish key data liaisons with relevant PCORnet stakeholders (eg. ONC, FDA, Payors)
+
+> The Data Committee’s purpose is to oversee PCORnet’s data network, which is managed by the [Coordinating Center](http://www.pcornet.org/about-pcornet/pcornet-coordinating-center/). It will also be charged to stimulate informatics and research data innovations that advance the goals of PCORnet. This Committee of the PCORnet Council will be composed of a Chair and up to 10 members drawn from the voting members of the PCORnet Council, or their designees. At least two members will be patients. -- (Section 1.1.6, [PCORnet Governance Policy](http://pcornet.org/wp-content/uploads/2015/12/PCORnet-Governance-Policies-final.pdf))
