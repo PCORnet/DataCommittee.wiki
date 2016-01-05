@@ -7,6 +7,7 @@ to be developed in coordination with [[the other Committees|Description-of-the-P
     - In person semi annual.  Would be good to get a date soon and location 
     - Webinars every two weeks initially, moving to monthly 
   - Develops an email distribution list and internet forums to increase transparency and promote PCORnet innovations
+    - *let's [evaluate the OHDSI principles of transparency etc. (#5)](../../issues/5)*
   - Creates workgroups when necessary 
   - Works with other committees to identify cross cutting topics and delineate responsibilities
   - Defines Specific Aims, Objectives, Milestones and Metrics 
