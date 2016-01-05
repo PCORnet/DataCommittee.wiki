@@ -10,9 +10,10 @@ to be developed in coordination with [[the other Committees|Description-of-the-P
     - Webinars every two weeks initially, moving to monthly 
   - Develops an email distribution list and internet forums to increase transparency and promote PCORnet innovations
     - *let's [evaluate the OHDSI principles of transparency etc. (#5)](../../issues/5)*
+    - *KUMC can host email distribution lists with public archives; e.g. [gpc-dev](http://listserv.kumc.edu/pipermail/gpc-dev/)*
   - Creates workgroups when necessary
-    - *create 1st work group*
-    - *process (perhaps just suggestions) on work group creation*
+    - *issue? create 1st work group*
+    - *issue? process (perhaps just suggestions) on work group creation*
   - Works with other committees to identify cross cutting topics and delineate responsibilities
   - Defines Specific Aims, Objectives, [Milestones](../../milestones) and Metrics 
   - Establish key data liaisons with relevant PCORnet stakeholders (eg. ONC, FDA, Payors) 
