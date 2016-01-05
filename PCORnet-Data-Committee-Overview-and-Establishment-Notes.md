@@ -74,9 +74,9 @@ Related work:
    - [Post-processing DataBuilder output to create a single, flat table representing visits as time-series-- i.e. one row per patient-date and one (or more) column/s per variable](https://github.com/UTHSCSA-CIRD/datafinisher)
    - [Various methods for finding a control cohort given a disease cohort](https://github.com/UTHSCSA-CIRD/Rcasematch)
 
-## Analytics
+### Analytics
 
-## Crossover with CTSA
+## #Crossover with CTSA
 
 Note efforts toward [CIDR][] collaboration starting July 2012.
 
