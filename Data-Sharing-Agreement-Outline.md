@@ -66,41 +66,41 @@ To date, there was been a lack of clarity across all the networks as to what ins
 Flavors of data sharing.  Which ones are supported currently by the CDRNs and PPRNs?
 
 1. Public internet searchable
-  a. High level counts of who’s in a network
+  - High level counts of who’s in a network
 2. System Access
-  a. De-id, LDS, PHI
-  b. Current CDRN/GPC partner or not
-  c. View
-    i. I2b2
-      1. Conduct count
-      2. Do free text search
-      3. See timeline or analysis plugin
-    ii. Babel
-  d. Write
-    i. Update babel
-    ii. REDCap
+  - De-id, LDS, PHI
+  - Current CDRN/GPC partner or not
+  - View
+    - I2b2
+      - Conduct count
+      - Do free text search
+      - See timeline or analysis plugin
+    - Babel
+  - Write
+    - Update babel
+    - REDCap
 3. Receive results
-  a. Aggregate counts
-    i. Need consistency on obfuscated cell size restrictions (<10, <=10, <5, no restriction)
-  b. Detailed analysis
-    i. Histograms
-    ii. Logistic regression and resulting reports
-    iii. Distributed Research Network queries across sites/CDRNs
+  - Aggregate counts
+    - Need consistency on obfuscated cell size restrictions (<10, <=10, <5, no restriction)
+  - Detailed analysis
+    - Histograms
+    - Logistic regression and resulting reports
+    - Distributed Research Network queries across sites/CDRNs
 4. Ship data
-  a. De-id
-  b. LDS
-  c. PHI
-  d. Agree to refresh or one time extraction?
+  - De-id
+  - LDS
+  - PHI
+  - Agree to refresh or one time extraction?
 5. Link data
-  a. Share data between two or more data partners one time
-  b. Patient de-duplication between partners desired?
-  c. Link without PHI exchange ala hash or unique ID
+  - Share data between two or more data partners one time
+  - Patient de-duplication between partners desired?
+  - Link without PHI exchange ala hash or unique ID
 6. Exchange data
-  a. Link or persist sharing between data partners on an agreed upon frequency
-    i. PPRN to CDRN
-    ii. CDRN to Payor
-    iii. Patient to CDRN site
-    iv. Patient to PPRN
+  - Link or persist sharing between data partners on an agreed upon frequency
+    - PPRN to CDRN
+    - CDRN to Payor
+    - Patient to CDRN site
+    - Patient to PPRN
 
 Data Sharing Grid
 - Would be good to understand where people sit currently
