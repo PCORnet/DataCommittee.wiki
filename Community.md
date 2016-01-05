@@ -28,6 +28,9 @@ Related work:
    - [Post-processing DataBuilder output to create a single, flat table representing visits as time-series-- i.e. one row per patient-date and one (or more) column/s per variable](https://github.com/UTHSCSA-CIRD/datafinisher)
    - [Various methods for finding a control cohort given a disease cohort](https://github.com/UTHSCSA-CIRD/Rcasematch)
 
+ - [Semantic Processing of EHR data for Clinical Research](http://arxiv.org/abs/1511.03036). H. Sun, K. Depraetere, J. De Roo, G. Mels, B. De Vloed, M. Twagirumukiza, D. Colaert. Journal of Biomedical Informatics
+   - "It is also possible to further convert data to application semantics and store the converted results in clinical research databases, e.g. i2b2, OMOP, to support different clinical research settings."
+
 ### Analytics
 
 ## #Crossover with CTSA
