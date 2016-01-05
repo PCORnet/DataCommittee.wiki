@@ -13,7 +13,7 @@ PCORnet's website contains further details on [Governance Policies](http://pcorn
 ### Initial tasks
 In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, and further instruction of PCORI:
 
-- Complete Committee by selecting two patient committee members as we didn't receive any on initial nomination process.  Current membership:  
+- Complete Committee by selecting two patient committee members as we didn't receive any on initial nomination process ([#4](../../issues/4)).  Current membership:  
   - Russ Waitman (chair, GPC CDRN)
   - Bowen Chung (Community PPRN, new member perspective)
   - Keith Marsolo (ICN PPRN, PEDSnet crossover, prior co-chair, CDM-OMOP-i2b2 intersection)
