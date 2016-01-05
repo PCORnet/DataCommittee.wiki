@@ -30,7 +30,7 @@ Related work:
 
  - [Semantic Processing of EHR data for Clinical Research](http://arxiv.org/abs/1511.03036). H. Sun, K. Depraetere, J. De Roo, G. Mels, B. De Vloed, M. Twagirumukiza, D. Colaert. Journal of Biomedical Informatics
    - "It is also possible to further convert data to application semantics and store the converted results in clinical research databases, e.g. i2b2, OMOP, to support different clinical research settings."
-   - see also [http://www.salusproject.eu/ SALUS], Scalable, Standard based Interoperability Framework for Sustainable Proactive Post Market Safety Studies
+   - see also [SALUS](http://www.salusproject.eu/), Scalable, Standard based Interoperability Framework for Sustainable Proactive Post Market Safety Studies
 
 ### Analytics
 
