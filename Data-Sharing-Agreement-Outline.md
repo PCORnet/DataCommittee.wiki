@@ -179,9 +179,15 @@ Is the agreement network wide or with all the sites?
 - it's an agreement signed by the networks that represents their sites but sites can update their sharing status level.  
 - from Amy's perspective would be easiest if every site did it.  
 
-Site/institutions would profile their level of sharing similar to patients using the  [Platform for Engaging Everyone Responsively (PEER)](http://www.geneticalliance.org/programs/biotrust/peer) used by [CENA](http://www.geneticalliance.org/programs/biotrust/cena)
+Site/institutions would profile their level of sharing similar to patients using the [Platform for Engaging Everyone Responsively (PEER)](http://www.geneticalliance.org/programs/biotrust/peer) used by [CENA](http://www.geneticalliance.org/programs/biotrust/cena)
 
 Do bronze silver and gold settings for sharing.  So define packages of the discrete settings.  You may change it quarterly.  
+
+Samples of how patients set their sharing comfort levels with PEER:![PEER patient sharing profiles](http://www.geneticalliance.org/sites/default/files/images/Privacy-Settings-PEER.png) 
+then each institution could compare its profile with others and adjust as trust builds: ![](http://www.geneticalliance.org/sites/default/files/images/Privacy-Dashboard-PEER.png)
+
+
+
 
 Levels of data access
 - can use data for all purposes 
