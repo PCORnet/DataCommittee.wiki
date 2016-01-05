@@ -55,7 +55,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
 
 - Foster the Data **Community** via PCORnet
   - Determine placement and participation of PCORnet data infrastructure in larger context and communities of evolving health data ecosystem.
-    - Eye towards maximizing reuse of other infrastructure/analytics, ability to contribute to other data intensive research (enhancing sustainability), engage data scientists in applying their methods to advance our nations' health
+    - Eye towards maximizing reuse of other infrastructure/analytics, ability to catalyze to other data intensive research (enhancing sustainability), engage data scientists in applying their methods to advance our nations' health
   - NIH/NCATS/CTSA
   - ONC PCORnet trustfund activities and SI Framework
   - Surveillance: OMOP IMEDS Sentinel
