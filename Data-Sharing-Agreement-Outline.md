@@ -23,46 +23,45 @@ To date, there was been a lack of clarity across all the networks as to what ins
     - Provider level
 
 2. User Types
-- Within a PCORnet/CDRN institution
-- Outside the CDRN/PPRN or PCORnet
-- Coordination/honest broker role
-- Super user -> novice
-- Faculty -> student
+  - Within a PCORnet/CDRN institution
+  - Outside the CDRN/PPRN or PCORnet
+  - Coordination/honest broker role
+  - Super user -> novice
+  - Faculty -> student
 
 3. User requirements
-- Training
-  - HIPAA/security 
-  - Human subjects research /CITI
-- Security 
-  - of connection to resources
-  - of systems when possessing data
+  - Training
+    - HIPAA/security 
+    - Human subjects research /CITI
+  - Security 
+    - of connection to resources
+    - of systems when possessing data
 
 4. User channel flows
-- Use PopMedNet
-  - query
-  - submit and receive analysis
-- Use other tools ODHSI/OMOP/i2b2
-- Develop/deploy analysis 
-- Receive results
-- Receive data
-- Review meta data and data quality profiles
-- Sponsor students and contractors.
-
+  - Use PopMedNet
+    - query
+    - submit and receive analysis
+  - Use other tools ODHSI/OMOP/i2b2
+  - Develop/deploy analysis 
+  - Receive results
+  - Receive data
+  - Review meta data and data quality profiles
+  - Sponsor students and contractors.
 
 5. Intended Use
-- Profit versus non-profit
-- Commercial use 
-- Research 
-- Competitive
-- Postmarket surveillance
-- Quality improvement
+  - Profit versus non-profit
+  - Commercial use 
+  - Research 
+  - Competitive
+  - Postmarket surveillance
+  - Quality improvement
 
 6. Standard boilerplate in agreements
-- Indemnity (implications of PHI versus deid/lds)
-- Warranty (same)
-- Termination
-- Renewal
-- Definitions
+  - Indemnity (implications of PHI versus deid/lds)
+  - Warranty (same)
+  - Termination
+  - Renewal
+  - Definitions
 
 Flavors of data sharing.  Which ones are supported currently by the CDRNs and PPRNs?
 
