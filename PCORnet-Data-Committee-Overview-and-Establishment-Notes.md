@@ -13,25 +13,39 @@ PCORnet's website contains further details on [Governance Policies](http://pcorn
 ### Initial tasks
 In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, and further instruction of PCORI:
 
-- Select two patient committee members as we didn't receive any on initial nomination process.  
+- Complete Committee by selecting two patient committee members as we didn't receive any on initial nomination process.  Current membership:  
+  - Russ Waitman (chair, GPC CDRN)
+  - Bowen Chung (Community PPRN, new member perspective)
+  - Keith Marsolo (ICN PPRN, PEDSnet crossover, prior co-chair, CDM-OMOP-i2b2 intersection)
+  - Abel Kho (CAPriCORN CDRN, prior co-chair)
+  - Michael Kahn (PORTAL and PEDSnet CDRN, OMOP-OMOP)
+  - Michael Matheny (VA, pSCANNER, MidSouth crossover)
+  - Daniella Meeker (pSCANNER CDRN and requested by PPRNs, CDM-OMOP)
+  - Rachel Hess (PaTH CDRN)
+  - Shawn Murphy (SCILHS, core i2b2 team -> CDM integration)
+  - Leslie Curtis (CC) and seeking other non-voting liaisons (eg. Jamie Skipper at the Office of the National Coordinator: ONC)
+
 
 - Develop a Living Committee Charter and Data Infrastructure Oversight Process in coordination with the other Committees and Coordinating Center that:
   - Establishes a meeting schedule 
-  - Develops an email distribution list and public internet forums
+  - Develops an email distribution list and internet forums to increase transparency and promote PCORnet innovations
   - Creates workgroups when necessary 
   - Works with other committees to identify cross cutting topics and delineate responsibilities
   - Defines Specific Aims, Objectives, Milestones and Metrics 
+  - Establish key data liaisons with relevant PCORnet stakeholders (eg. ONC, FDA, Payors) 
 
 - Assess current Data Strategy Implementation
-  - Timeline for Development and Deployment of the Distributed Research Network (DRN) component
-  - Timeliness, affordability, scalability at Operation
+  - Timeline for Development and Deployment of the Distributed Research Network (DRN) 
+    - What data (CDM 1,2,3, other) and functionality (data quality checks, query, DRN analysis) are available where by when?
+  - Timeliness, affordability, scalability of DRN at operation
+  - Understand development and project management approaches and decision making
 
-- Establish Data Governance and Institutional Agreements to enable all the Use Cases needed for PCORnet to maximize sustainability and advance comparative effectiveness research
+- Establish Data Governance and Institutional Agreements to enable the Use Cases needed for PCORnet to achieve objectives, maximize sustainability and advance comparative effectiveness research
   - DRN operation, specifically: 
     - "Develop and oversee processes for requesting access to the DRN query tool in collaboration with the CC" (PCORI guidance to the committee)
     - "Monitor the use of the PopMedNet Query Tool in collaboration with the CC" (PCORI guidance to the committee)
   - PPRN <-> CDRN exchange
-  - Shipping Data
+  - Data 
 
 
 - Adjust development methodology
