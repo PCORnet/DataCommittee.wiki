@@ -13,15 +13,18 @@ PCORnet's website contains further details on [Governance Policies](http://pcorn
 ### Initial tasks
 In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, and further instruction of PCORI:
 
-- Developing the Committee Charter in coordination with the other chairs and:
+- Select two patient committee members as we didn't receive any on initial nomination process.  
+
+- Developing the Committee Charter and Data Infrastructure Oversight in coordination with the other chairs that:
   - Establishing a meeting schedule
   - Developing an email distribution list
-  - Creating workgroups when necessary
-  - Guidelines for engaging with the Executive Committee
-- Select two patient committee members as we didn't receive any on initial nomination process.  
+  - Creating workgroups when necessary 
+  - Evolves to identify cross cutting topics and responsibilities that intersect with Research and Engagement
+
 - Assess current Data Strategy Implementation
   - Timeline for Development and Deployment
   - Timeliness, affordability, scalability at Operation
+
 - Foster Data **Community** via PCORnet
   - Determine placement and participation of PCORnet data infrastructure in larger context and communities
   - NIH/NCATS/CTSA
