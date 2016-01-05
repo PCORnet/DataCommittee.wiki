@@ -34,7 +34,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Defines Specific Aims, Objectives, Milestones and Metrics 
   - Establish key data liaisons with relevant PCORnet stakeholders (eg. ONC, FDA, Payors) 
 
-- Assess current Data Strategy Implementation
+- Assess current data strategy implementation approach
   - Timeline for Development and Deployment of the Distributed Research Network (DRN) 
     - What data (CDM 1,2,3, other) and functionality (data quality checks, query, DRN analysis) are available where by when?
   - Timeliness, affordability, scalability of DRN at operation
