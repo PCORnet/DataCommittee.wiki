@@ -53,13 +53,15 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Data 
 
 
-- Adjust development methodology
-
 - Foster Data **Community** via PCORnet
-  - Determine placement and participation of PCORnet data infrastructure in larger context and communities
+  - Determine placement and participation of PCORnet data infrastructure in larger context and communities of evolving health data ecosystem.
+
   - NIH/NCATS/CTSA
   - ONC PCORnet trustfund activities and SI Framework
   - Surveillance: OMOP IMEDS Sentinel
+
+- Adjust development methodology
+
 
 Other activities may include:
 - Identify high priority data domains for inclusion in the data network
