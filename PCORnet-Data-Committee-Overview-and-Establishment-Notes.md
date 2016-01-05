@@ -15,21 +15,35 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
 
 - Select two patient committee members as we didn't receive any on initial nomination process.  
 
-- Developing the Committee Charter and Data Infrastructure Oversight in coordination with the other chairs that:
-  - Establishing a meeting schedule
-  - Developing an email distribution list
-  - Creating workgroups when necessary 
-  - Evolves to identify cross cutting topics and responsibilities that intersect with Research and Engagement
+- Develop a Living Committee Charter and Data Infrastructure Oversight Process in coordination with the other Committees and Coordinating Center that:
+  - Establishes a meeting schedule 
+  - Develops an email distribution list and public internet forums
+  - Creates workgroups when necessary 
+  - Works with other committees to identify cross cutting topics and delineate responsibilities
+  - Defines Specific Aims, Objectives, Milestones and Metrics 
 
 - Assess current Data Strategy Implementation
-  - Timeline for Development and Deployment
+  - Timeline for Development and Deployment of the Distributed Research Network (DRN) component
   - Timeliness, affordability, scalability at Operation
+
+- Establish Data Governance and Institutional Agreements to enable all the Use Cases needed for PCORnet to maximize sustainability and advance comparative effectiveness research
+  - DRN operation
+  - PPRN <-> CDRN exchange
+  - Shipping Data
+
+- Adjust development methodology
 
 - Foster Data **Community** via PCORnet
   - Determine placement and participation of PCORnet data infrastructure in larger context and communities
   - NIH/NCATS/CTSA
   - Surveillance: OMOP IMEDS Sentinel
 - Establish Data Governance to enable PCORnet to meet the varied uses required by members and pending protocols.  
+
+- Information Security
+
+- Interventional Informatics and Data Collection 
+
+
 
 Other activities may include:
 - Identify high priority data domains for inclusion in the data network
