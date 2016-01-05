@@ -28,6 +28,8 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
 
 - Develop a Living Committee Charter and Data Infrastructure Oversight Process in coordination with the other Committees and Coordinating Center that:
   - Establishes a meeting schedule 
+    - In person semi annual.  Would be good to get a date soon and location 
+    - Webinars every two weeks initially, moving to monthly 
   - Develops an email distribution list and internet forums to increase transparency and promote PCORnet innovations
   - Creates workgroups when necessary 
   - Works with other committees to identify cross cutting topics and delineate responsibilities
@@ -39,9 +41,11 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
     - What data (CDM 1,2,3, other) and functionality (data quality checks, query, DRN analysis) are available where by when?
   - Timeliness, affordability, scalability of DRN at operation
   - Understand development and project management approaches and decision making
+  - **Metric/Goal: initial assessments critical to PCORI: Jan-Feb 2016.**
 
 - Establish Data Governance and Institutional Agreements to enable the Use Cases needed for PCORnet to achieve objectives, maximize sustainability and advance comparative effectiveness research
   - reference [[Data Sharing Agreement Outline]] 
+  - **Metric/Goal: agreement supports the obesity studies by June 2016.**
   - DRN operation, specifically: 
     - "Develop and oversee processes for requesting access to the DRN query tool in collaboration with the CC" (PCORI guidance to the committee)
     - "Monitor the use of the PopMedNet Query Tool in collaboration with the CC" (PCORI guidance to the committee)
@@ -54,6 +58,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
 - Foster Data **Community** via PCORnet
   - Determine placement and participation of PCORnet data infrastructure in larger context and communities
   - NIH/NCATS/CTSA
+  - ONC PCORnet trustfund activities and SI Framework
   - Surveillance: OMOP IMEDS Sentinel
 
 Other activities may include:
