@@ -3,12 +3,14 @@
 to be developed in coordination with [[the other Committees|Description-of-the-PCORnet-Committees]] and Coordinating Center that:
 
 
-  - Establishes a meeting schedule 
+  [ ] Establishes a meeting schedule 
     - In person semi annual.  Would be good to get a date soon and location 
     - Webinars every two weeks initially, moving to monthly 
-  - Develops an email distribution list and internet forums to increase transparency and promote PCORnet innovations
+  [ ] Develops an email distribution list and internet forums to increase transparency and promote PCORnet innovations
     - *let's [evaluate the OHDSI principles of transparency etc. (#5)](../../issues/5)*
-  - Creates workgroups when necessary 
+  - Creates workgroups when necessary
+    [ ] create 1st work group
+    [ ] process (perhaps just suggestions) on work group creation
   - Works with other committees to identify cross cutting topics and delineate responsibilities
   - Defines Specific Aims, Objectives, Milestones and Metrics 
   - Establish key data liaisons with relevant PCORnet stakeholders (eg. ONC, FDA, Payors) 
