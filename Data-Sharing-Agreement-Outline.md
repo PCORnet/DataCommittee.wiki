@@ -3,22 +3,22 @@ Russ Waitman, Steve Fennel, Dan Connolly, Amy Sokol KUMC Draft.
 To date, there was been a lack of clarity across all the networks as to what institutions, network,s and people are agreeing to share: what, how, to whom, frequency, for what purpose.  Having a data sharing governance approach that is inclusive but promotes transparency will help the network and its researchers.  
 
 1. Data Source:
-- HIPAA considerations
-  - Fully deidentified
-    - Need consistency on data shifting
-  - Limited data set
-  - Contains PHI
-- Patient data
-  - Structured data
-  - Free text (scrubbed, not scrubbed)
-- Provider data
-  - Individual docs
-  - Systems/clinics
+  - HIPAA considerations
+    - Fully deidentified
+      - Need consistency on data shifting
+    - Limited data set
+    - Contains PHI
+  - Patient data
+    - Structured data
+    - Free text (scrubbed, not scrubbed)
+  - Provider data
+    - Individual docs
+    - Systems/clinics
 
-- EMR and other meta data
-  - Content concepts
-    - Eg: RxCUI, ICD9, SNOMED
-  - System usage
+  - EMR and other meta data
+    - Content concepts
+      - Eg: RxCUI, ICD9, SNOMED
+    - System usage
     - Patient level
     - Provider level
 
