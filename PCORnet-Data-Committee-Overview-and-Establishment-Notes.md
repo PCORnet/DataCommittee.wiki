@@ -79,42 +79,6 @@ The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Proje
 
  - [GPC ticket #26](https://informatics.gpcnetwork.org/trac/Project/ticket/26) - de-identification of dates in GPC shared datasets: date shifting? by how much?
 
-
-### Code contribution
-
-Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/):
- - on github:
-   - [hms-dbmi/i2b2-to-PCORNET-CDM](https://github.com/hms-dbmi/i2b2-to-PCORNET-CDM)
-     - not to be confused with [SCILHS i2b2 PCORnet Common Data Model Ontology](https://community.i2b2.org/wiki/display/SCILHS/SCILHS+i2b2+PCORnet+Common+Data+Model+Ontology+Home)
-   - [OHDSI/OMOPV4_PCORNetV1_ETL](https://github.com/OHDSI/OMOPV4_PCORNetV1_ETL)
-   - [AppInformatics/SEDI_to_PCORnetCDM](https://github.com/AppInformatics/SEDI_to_PCORnetCDM)
-   - [PEDSnet/pedsnetcdm_to_pcornetcdm](https://github.com/PEDSnet/pedsnetcdm_to_pcornetcdm)
-   - [https://github.com/chop-dbhi/ ](https://github.com/chop-dbhi/) and more specifically
-   - [https://github.com/chop-dbhi/data-models-sqlalchemy](https://github.com/chop-dbhi/data-models-sqlalchemy)
-
-
- - on bitbucket
-   - [gpcnetwork/gpc-pcornet-cdm](https://bitbucket.org/gpcnetwork/gpc-pcornet-cdm)
-
-
-Related work:
- - [MCW_BMI/unstructured-notes-deidentification](https://bitbucket.org/MCW_BMI/unstructured-notes-deidentification)
- - [gpcnetwork/bc_qa](https://bitbucket.org/gpcnetwork/bc_qa/) - GPC Breast Cancer Data Quality Reporting
- - [portaquery](https://bitbucket.org/gpcnetwork/portaquery) -- migrate an query between i2b2 sites
- - [DECOY](https://github.com/PCORnet/DECOY) - Data Entrepreneur Clinical Observables Yardstick *toward a clinical equivalent to DeSYN PUF Files'' 
-
-[Clinical Informatics Research Division](https://github.com/UTHSCSA-CIRD/) (GPC site at UT Health Science Center at San Antonio):
- - on github:
-   - [Cohort characterization by finding over and under represented facts](https://github.com/UTHSCSA-CIRD/chinotype)
-   - [Post-processing DataBuilder output to create a single, flat table representing visits as time-series-- i.e. one row per patient-date and one (or more) column/s per variable](https://github.com/UTHSCSA-CIRD/datafinisher)
-   - [Various methods for finding a control cohort given a disease cohort](https://github.com/UTHSCSA-CIRD/Rcasematch)
-
-### Analytics
-
-## #Crossover with CTSA
-
-Note efforts toward [CIDR][] collaboration starting July 2012.
-
-[CIDR]: http://clinfowiki.org/wiki/index.php/CIDR
+*Code Contribution etc. moved to [[Community]]*
 
 [[ConcordanceTerms]]?
