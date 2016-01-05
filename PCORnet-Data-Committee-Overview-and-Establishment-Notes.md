@@ -53,30 +53,23 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Data 
 
 
-- Foster Data **Community** via PCORnet
+- Foster the Data **Community** via PCORnet
   - Determine placement and participation of PCORnet data infrastructure in larger context and communities of evolving health data ecosystem.
-
+    - Eye towards maximizing reuse of other infrastructure/analytics, ability to contribute to other data intensive research (enhancing sustainability), engage data scientists in applying their methods to advance our nations' health
   - NIH/NCATS/CTSA
   - ONC PCORnet trustfund activities and SI Framework
   - Surveillance: OMOP IMEDS Sentinel
 
-- Adjust development methodology
+- Develop processes and methodologies for continued PCORnet innovation regarding applicable data model and software/methods development
+  - Identify high priority data domains for inclusion in the data network (PCORI guidance to the committee)
+  - Develop and propose annual updates of the Common Data Model (PCORI guidance to the committee)
+  - Develop and propose optional modules to the Common Data Model (PCORI guidance to the committee)
 
-
-Other activities may include:
-- Identify high priority data domains for inclusion in the data network
-- Develop and propose annual updates of the Common Data Model
-- Develop and propose optional modules to the Common Data Model
-- Monitor data quality of the DRN (will require regular reporting from the CC)
-
+- Monitor data quality of the DRN (will require regular reporting from the CC) (PCORI guidance to the committee)
 
 - Information Security
 
-- Interventional Informatics and Data Collection 
-
-
-
-
+- Interventional Informatics, Data Collection and EMR Integration
 
 
 The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Project/wiki/DataCommittee) has some earlier thoughts.
