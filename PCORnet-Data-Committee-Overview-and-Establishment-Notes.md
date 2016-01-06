@@ -66,7 +66,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Develop and propose annual updates of the Common Data Model (PCORI guidance to the committee)
   - Develop and propose optional modules to the Common Data Model (PCORI guidance to the committee)
 
-- Monitor data quality of the DRN (will require regular reporting from the CC) (PCORI guidance to the committee)
+- Monitor [[Data Quality]] of the DRN (will require regular reporting from the CC) (PCORI guidance to the committee)
 
 - Information Security
 
