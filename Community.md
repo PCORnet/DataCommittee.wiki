@@ -39,3 +39,16 @@ Related work:
 Note efforts toward [CIDR][] collaboration starting July 2012.
 
 [CIDR]: http://clinfowiki.org/wiki/index.php/CIDR
+
+## Misc (todo: organize)
+
+  - [StoryTellingAndTestCases](https://informatics.gpcnetwork.org/trac/Project/wiki/StoryTellingAndTestCases)
+*see also [ModelMashUp](https://informatics.gpcnetwork.org/trac/Project/wiki/ModelMashUp)*
+
+  - liaisons?
+    - NLM Value Set Authority Center?
+      - UMLS?
+    - CTSA, ACTS?
+    - ODHSI?
+  - architecture: OWL? schema.org?
+    - relevant research: [Jos D. and co 2015 JBMI](http://www.j-biomed-inform.com/article/S1532-0464%2815%2900231-2/abstract)
