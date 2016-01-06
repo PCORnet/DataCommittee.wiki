@@ -45,7 +45,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
 
 - Establish Data Governance and Institutional Agreements to enable the Use Cases needed for PCORnet to achieve objectives, maximize sustainability and advance comparative effectiveness research
   - reference [[Data Sharing Agreement Outline]] from Russ and the GPC team
-  - **[Metric/Goal: agreement supports the obesity studies by June 2016](../../milestones/obesity-study-sharing).**
+  - **[Metric/Goal: agreement supports the obesity studies by June 2016](../milestones/obesity-study-sharing).**
   - DRN operation, specifically: 
     - "Develop and oversee processes for requesting access to the DRN query tool in collaboration with the CC" (PCORI guidance to the committee)
     - "Monitor the use of the PopMedNet Query Tool in collaboration with the CC" (PCORI guidance to the committee)
