@@ -59,6 +59,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - NIH/NCATS/CTSA
   - ONC PCORnet trustfund activities and SI Framework
   - Surveillance: OMOP IMEDS Sentinel
+    - For example why not promote PCORnet but partnering with ODHSI ([#7](https://github.com/PCORnet/DataCommittee/issues/7))
 
 - Develop processes and methodologies for continued PCORnet innovation regarding applicable data model and software/methods development
   - Identify high priority data domains for inclusion in the data network (PCORI guidance to the committee)
