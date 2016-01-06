@@ -82,4 +82,3 @@ The [GPC wiki DataCommittee topic](https://informatics.gpcnetwork.org/trac/Proje
 
 *Code Contribution etc. moved to [[Community]]*
 
-[[ConcordanceTerms]]?
