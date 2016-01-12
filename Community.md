@@ -10,6 +10,7 @@ Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-
    - [PEDSnet/pedsnetcdm_to_pcornetcdm](https://github.com/PEDSnet/pedsnetcdm_to_pcornetcdm)
    - [https://github.com/chop-dbhi/ ](https://github.com/chop-dbhi/) and more specifically
    - [https://github.com/chop-dbhi/data-models-sqlalchemy](https://github.com/chop-dbhi/data-models-sqlalchemy)
+   - [https://github.com/ufbmi/pcornet_cdm](https://github.com/ufbmi/pcornet_cdm)
 
 
  - on bitbucket
