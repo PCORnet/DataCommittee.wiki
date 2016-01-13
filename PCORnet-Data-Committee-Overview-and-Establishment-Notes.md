@@ -52,6 +52,7 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - PPRN <-> CDRN exchange
   - Data 
 
+- Monitor [[Data Quality]] of the DRN (will require regular reporting from the CC) (PCORI guidance to the committee)
 
 - Foster the Data [[Community]] via PCORnet
   - Determine placement and participation of PCORnet data infrastructure in larger context and communities of evolving health data ecosystem.
@@ -66,7 +67,6 @@ In reviewing our guidance, my assessment, the RAND PCORnet evaluation report, an
   - Develop and propose annual updates of the Common Data Model (PCORI guidance to the committee)
   - Develop and propose optional modules to the Common Data Model (PCORI guidance to the committee)
 
-- Monitor [[Data Quality]] of the DRN (will require regular reporting from the CC) (PCORI guidance to the committee)
 
 - Information Security
 
