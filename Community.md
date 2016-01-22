@@ -12,7 +12,7 @@ Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-
    - [https://github.com/chop-dbhi/data-models-sqlalchemy](https://github.com/chop-dbhi/data-models-sqlalchemy)
    - [https://github.com/ufbmi/pcornet_cdm](https://github.com/ufbmi/pcornet_cdm)
    - [CDM v3.0 errata at https://github.com/CDMFORUM/CDM-ERRATA] (https://github.com/CDMFORUM/CDM-ERRATA)
-
+   - [LHSNet at https://github.com/LHSNet/PCORNet-CDM](https://github.com/LHSNet/PCORNet-CDM)
 
  - on bitbucket
    - [gpcnetwork/gpc-pcornet-cdm](https://bitbucket.org/gpcnetwork/gpc-pcornet-cdm)
