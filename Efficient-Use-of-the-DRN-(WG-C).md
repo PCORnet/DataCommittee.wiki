@@ -1,0 +1,1 @@
+The PCORNet Distributed Research Network should be used efficiently without incurring undue burden to contributors. This WG will create recommendations for approaches and practices that can support this objective.
