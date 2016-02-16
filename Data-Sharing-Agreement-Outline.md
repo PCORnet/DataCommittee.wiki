@@ -5,9 +5,12 @@ To date, there was been a lack of clarity across all the networks as to what ins
 1. Data Source:
   - HIPAA considerations
     - Fully deidentified
-      - Need consistency on data shifting
+      - Need consistency on data shifting - (e.g. required statistical certification)
     - Limited data set
     - Contains PHI
+  - Other Regulations 
+    - State Regulations (e.g. HIV, substance abuse treatment programs)
+    - Federal Regulations for Part 2 Facilities
   - Patient data
     - Structured data
     - Free text (scrubbed, not scrubbed)
