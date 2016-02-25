@@ -54,3 +54,9 @@ Note efforts toward [CIDR][] collaboration starting July 2012.
     - ODHSI?
   - architecture: OWL? schema.org?
     - relevant research: [Jos D. and co 2015 JBMI](http://www.j-biomed-inform.com/article/S1532-0464%2815%2900231-2/abstract)
+
+
+ 1. Intake - questions and requests (to the PCORnet data committee)
+ 2. Developer support - PCORnet developer community... ETL code... best in git
+ 3. Document serving - "sharepoint like" - git is a distraction
+
