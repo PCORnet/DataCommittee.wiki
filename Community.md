@@ -63,7 +63,11 @@ Note efforts toward [CIDR][] collaboration starting July 2012.
  1. Intake - questions and requests (to the PCORnet data committee)
     - forums? a la OHDSI forums?
     - behond data committe: [CDM errata issue tracker](https://github.com/CDMFORUM/CDM-ERRATA/issues)
- 2. Developer support - PCORnet developer community... ETL code... best in git
+ 2. Developer support - PCORnet developer community... ETL code... best in git; github is dominant open source community, but alternative such as gitlab, bitbucket can be ok, provided they are
+    - public
+      - password-protected stuff can be useful, though the friction
+    - version history
+    - issue tracking
  3. Document serving - "sharepoint like" - git is a distraction
 
 "forums" and "forums"
