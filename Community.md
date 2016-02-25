@@ -56,11 +56,19 @@ Note efforts toward [CIDR][] collaboration starting July 2012.
     - relevant research: [Jos D. and co 2015 JBMI](http://www.j-biomed-inform.com/article/S1532-0464%2815%2900231-2/abstract)
 
 
-## @@ code notes
+## @@ call notes
+
+@dckc, @rusincovitch, ...
 
  1. Intake - questions and requests (to the PCORnet data committee)
-    - forums?
+    - forums? a la OHDSI forums?
     - behond data committe: [CDM errata issue tracker](https://github.com/CDMFORUM/CDM-ERRATA/issues)
  2. Developer support - PCORnet developer community... ETL code... best in git
  3. Document serving - "sharepoint like" - git is a distraction
 
+"forums" and "forums"
+PCORnet forums (periodic meetings)
+  - CDM forum
+    - [CDM forum interest groups](https://pcornet.imeetcentral.com/networkcollaboration/forum/4064165/)
+  - DRN-OC forum
+  - research and DRN forum
