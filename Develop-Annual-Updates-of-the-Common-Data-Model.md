@@ -9,4 +9,4 @@ Deliverables:
 - An overall report of ability of CDM to meet needs of Obesity studies and ADAPTABLE will be provided at the end of 12 months. 
 
 ###Related Content
-- [Guidance for Potential CDM Enhancement] (https://github.com/PCORnet/DataCommittee/wiki/Guidance-for-Potential-CDM-Enhancement)
+- [Guidance for Potential CDM Enhancement] (https://github.com/PCORnet/DataCommittee/wiki/Guidance-for-Potential-CDM-Enhancements)
