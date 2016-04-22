@@ -19,6 +19,13 @@ Heather Siefers (PPRN: MS-PPRN)
 Shelley Rusincovitch (project leader)  
 Leo Brothers (coordinator)
 
+###Related content
+- [PCORnet Data Committee Overview and Establishment Notes] (https://github.com/PCORnet/DataCommittee/wiki/PCORnet-Data-Committee-Overview-and-Establishment-Notes)
+- [Overview of PCORnet Committee Composition] (https://github.com/PCORnet/DataCommittee/wiki/Overview-of-PCORnet-Committee-Composition)
+- [Overview of Committee Chair Roles and Responsibilities] (https://github.com/PCORnet/DataCommittee/wiki/Overview-of-Committee-Chair-Roles-and-Responsibilities)
+- [Descriptions of the PCORnet Committee Chair Positions] (https://github.com/PCORnet/DataCommittee/wiki/Descriptions-of-the-PCORnet-Committee-Chair-Positions)
+- [Description of the PCORnet Committees] (https://github.com/PCORnet/DataCommittee/wiki/Description-of-the-PCORnet-Committees) 
+
 ###Scratchpad
 Living Committee Charter and Data Infrastructure Oversight Process
 *context: [[PCORnet-Data-Committee-Overview-and-Establishment-Notes]]*
