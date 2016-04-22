@@ -12,3 +12,6 @@ Metrics:
 - Projects hosted in or linked to the DISDE 
 - Issues logged 
 - Software commits and downloads
+
+###Related content
+- [Community] (https://github.com/PCORnet/DataCommittee/wiki/Community)
