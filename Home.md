@@ -1,5 +1,8 @@
 Welcome to the DataCommittee wiki!
 
+Foundational:
+- [Data Committee charter] (https://github.com/PCORnet/DataCommittee/wiki/Charter)
+
 Objectives and workgroups:
 - [Support **Efficient Use** of the PCORnet Data Network (VI.C.)] (https://github.com/PCORnet/DataCommittee/wiki/Support-Efficient-Use-of-the-PCORnet-Data-Network)
 - [PCORnet **Reciprocal Data Sharing Agreement** (VI.E.)] (https://github.com/PCORnet/DataCommittee/wiki/PCORnet-Reciprocal-Data-Sharing-Agreement)
