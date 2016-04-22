@@ -1,6 +1,8 @@
 ###Charter governance
 The PCORnet Data Committee charter is currently being voted upon by the PCORnet Council for approval. Once approved, the charter will be publicly posted.
 
+Meanwhile, an [Apr 4 draft](http://listserv.kumc.edu/pipermail/data.pcornet/2016q2/000130.html) is available.
+
 ###Committee membership
 Russ Waitman (chair, CDRN: GPC)  
 Ravi Bhosale (CDRN: OneFlorida)  
@@ -26,10 +28,6 @@ Leo Brothers (coordinator)
 - [Descriptions of the PCORnet Committee Chair Positions] (https://github.com/PCORnet/DataCommittee/wiki/Descriptions-of-the-PCORnet-Committee-Chair-Positions)
 - [Description of the PCORnet Committees] (https://github.com/PCORnet/DataCommittee/wiki/Description-of-the-PCORnet-Committees) 
 
-###Scratchpad
-Living Committee Charter and Data Infrastructure Oversight Process
-*context: [[PCORnet-Data-Committee-Overview-and-Establishment-Notes]]*
 
-to be developed in coordination with [[the other Committees|Description-of-the-PCORnet-Committees]] and Coordinating Center 
 
-See [Apr 4 draft](http://listserv.kumc.edu/pipermail/data.pcornet/2016q2/000130.html).
+
