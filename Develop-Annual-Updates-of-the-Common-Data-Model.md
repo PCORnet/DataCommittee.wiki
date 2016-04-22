@@ -7,3 +7,6 @@ Using the criteria developed above, in the first 6-months, the PDC will survey t
 Deliverables: 
 - Process / governance to develop and process annual updates to CDM 
 - An overall report of ability of CDM to meet needs of Obesity studies and ADAPTABLE will be provided at the end of 12 months. 
+
+###Related Content
+- [Guidance for Potential CDM Enhancement] (https://github.com/PCORnet/DataCommittee/wiki/Guidance-for-Potential-CDM-Enhancement)
