@@ -1,7 +1,5 @@
 ###Charter governance
-The PCORnet Data Committee charter has been approved by the PCORnet Council as of April 22, 2016. The charter will be publicly posted shortly.
-
-Meanwhile, an [Apr 4 draft](http://listserv.kumc.edu/pipermail/data.pcornet/2016q2/000130.html) is available.
+The [PCORnet Data Committee charter](https://github.com/PCORnet/DataCommittee/blob/master/PCORnet%20Data%20Committee%20Charter%202016.pdf) has been approved by the PCORnet Council as of April 22, 2016.
 
 ###Committee membership
 Russ Waitman (chair, CDRN: GPC)  
