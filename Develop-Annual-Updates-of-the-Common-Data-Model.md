@@ -4,6 +4,14 @@ In collaboration with the Coordinating Center, create the processes and governan
 
 Using the criteria developed above, in the first 6-months, the PDC will survey the domains representing in the CDM and, in collaboration with the research committee, identify high value domains for inclusion in the PCORnet CDM. The PDC will also assess the initial adequacy of the PCORnet CDM structure to support the Obesity observational studies and ADAPTABLE study. Based on this assessment, the PDC will make recommendations to DRNOC and the PCORnet council regarding further development or modification of the PCORnet data infrastructure. 
 
+Members:
+- Daniella Meeker (lead)
+- Rachel Hess
+- Michael Matheny
+- Shawn Murphy
+- Ravi Bhosale
+- Russ Waitman
+
 Deliverables: 
 - Process / governance to develop and process annual updates to CDM 
 - An overall report of ability of CDM to meet needs of Obesity studies and ADAPTABLE will be provided at the end of 12 months. 
