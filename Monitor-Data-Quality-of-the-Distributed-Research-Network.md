@@ -1,6 +1,12 @@
 ###Overview
 A data quality working group will be created to define the processes and governance necessary to monitor the quality of the data in the network. This may include approval of proposed data quality metrics proposed by the Coordinating Center, recommendations for new or modified metrics, and/or a proposal for the Data Community to propose new metrics and approaches to assessing data quality (eg. general and analysis-specific; pragmatic frameworks for EHRs). 
 
+Members:
+- Michael Kahn (lead)
+- Keith Marsolo
+- Daniella Meeker
+- Shawn Murphy
+
 Deliverable: 
 - Process and governance for proposing, defining, approving, monitoring data quality metrics by August 2016
 
