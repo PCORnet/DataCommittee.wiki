@@ -4,6 +4,11 @@ A PDC work group will determine how best to:
 - Specify open source licenses appropriate for generating PCORnet work products 
 - Provide an environment and establish processes for software development and issues tracking across the networks and the coordinating center 
 
+Members:
+- Michael Matheny (lead)
+- Shawn Murphy
+- Daniella Meeker
+
 Deliverable: 
 - Recommendations for the DISDE by April 2016 
 - Established DISDE by May 2016 
