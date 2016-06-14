@@ -2,6 +2,12 @@
 
 The vision of a national patient-centered clinical research network for conducting CER relies on the support and trust of individual patients, of the clinicians and healthcare systems participating in and providing data to the network, and of the public. To realize this vision a working group will be created to promote practices, with respect to data acquisition, linkage, storage, analysis, and transmission that are directed toward protecting the security and confidentiality of individual-level clinical data. 
 
+Members:
+- Abel Kho (lead)
+- Rachel Hess
+- Ravi Bhosale
+- Russ Waitman
+
 Deliverables: 
 - Processes and standards for preserving patient privacy such as de-identification standards (eg. Safe Harbor), responding a to data breach, privacy preserving record linkage, and recommendations for information security methods such as penetration testing are shared and disseminated. 
 
