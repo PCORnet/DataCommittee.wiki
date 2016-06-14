@@ -1,7 +1,13 @@
+
 ###Overview
 In collaboration with the PCORnet Coordinating Center (and its Distributed Research Network Operations Center) and the Research Committee Front Door Working Group, a PDC working group will
  1. specify, review, and oversee processes for requesting access to the Distributed Research Network (DRN) query tool; and
  2. monitor and assess the PopMedNet (PMN) Query tool usage. 
+
+Workgroup Members:
+- Shawn Murphy (lead)
+- Rachel Hess
+- Daniella Meeker
 
 Deliverable: 
 - Work collaboratively with the Coordinating Center to define process and standard operating procedures for requesting access to DRN query tool and metrics (with definitions)
