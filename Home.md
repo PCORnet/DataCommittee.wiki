@@ -3,6 +3,26 @@ Welcome to the DataCommittee wiki!
 Foundational:
 - [Data Committee charter] (https://github.com/PCORnet/DataCommittee/wiki/Charter)
 
+Members:
+- Russ Waitman (chair, CDRN: GPC)
+- Ravi Bhosale (CDRN: OneFlorida)
+- Bowen Chung (PPRN: Community and Patient-Partnered Centers of Excellence)
+- Rachel Hess (CDRN: PaTH)
+- Michael Kahn (CDRN: PORTAL, PEDSnet)
+- Abel Kho (CDRN: CAPriCORN)
+- Lesley Curtis (Coordinating Center)
+- Keith Marsolo (PPRN: ICN)
+- Michael Matheny (CDRN: pSCANNER, MidSouth)
+- Daniella Meeker (CDRN: pSCANNER)
+- Shawn Murphy (CDRN: SCILHS)
+- Heather Siefers (PPRN: MS-PPRN)
+
+Coordinating Center Staff:
+- Shelley Rusincovitch 
+- Ania Berchuch
+- Leo Brothers
+
+
 Objectives and workgroups:
 - [Support **Efficient Use** of the PCORnet Data Network (VI.C.)] (https://github.com/PCORnet/DataCommittee/wiki/Support-Efficient-Use-of-the-PCORnet-Data-Network)
 - [PCORnet **Reciprocal Data Sharing Agreement** (VI.E.)] (https://github.com/PCORnet/DataCommittee/wiki/PCORnet-Reciprocal-Data-Sharing-Agreement)
