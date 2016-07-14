@@ -5,7 +5,7 @@ Members:
 - Michael Kahn (lead)
 - Keith Marsolo
 - Daniella Meeker
-- Shawn Murphy
+- Michael Matheny
 
 Deliverable: 
 - Process and governance for proposing, defining, approving, monitoring data quality metrics by August 2016
