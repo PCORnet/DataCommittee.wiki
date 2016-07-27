@@ -19,8 +19,7 @@ Members:
 
 Coordinating Center Staff:
 - Shelley Rusincovitch 
-- Ania Berchuch
-- Leo Brothers
+- Ania Berchuck
 
 
 Objectives and workgroups:
