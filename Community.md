@@ -6,7 +6,7 @@
 
 ### Collaborative Development by PCORNet CDRN / PPRN
 
-(for reference: [pcornet CDRNs](http://pcornet.org/clinical-data-research-networks/))
+(for reference: [pcornet CDRNs](http://pcornet.org/clinical-data-research-networks/), [pcornet PPRNs](http://pcornet.org/patient-powered-research-networks/))
 
  - ADVANCE / OCHIN
  - CAPriCORN / Northwestern
@@ -29,6 +29,7 @@
    - [https://github.com/chop-dbhi/ ](https://github.com/chop-dbhi/) and more specifically
      - [https://github.com/chop-dbhi/data-models-sqlalchemy](https://github.com/chop-dbhi/data-models-sqlalchemy)
    - [PEDSnet/pedsnetcdm_to_pcornetcdm](https://github.com/PEDSnet/pedsnetcdm_to_pcornetcdm)
+   - [OHDSI/OMOPV4_PCORNetV1_ETL](https://github.com/OHDSI/OMOPV4_PCORNetV1_ETL)
  - NYC-CDRN / Cornell
  - OneFlorida / University of Florida
    - [ufbmi/pcornet_cdm](https://github.com/ufbmi/pcornet_cdm)
@@ -40,11 +41,11 @@
      - [SCILHS i2b2 PCORnet Common Data Model Ontology](https://community.i2b2.org/wiki/display/SCILHS/SCILHS+i2b2+PCORnet+Common+Data+Model+Ontology+Home)
  - PMS_DN
    - [to-PCORNET-CDM](https://github.com/hms-dbmi/i2b2-to-PCORNET-CDM)
+ - SEDI
+   - [AppInformatics/SEDI_to_PCORnetCDM](https://github.com/AppInformatics/SEDI_to_PCORnetCDM)
 
 Repositories related to the :
  - on github:
-   - [OHDSI/OMOPV4_PCORNetV1_ETL](https://github.com/OHDSI/OMOPV4_PCORNetV1_ETL)
-   - [AppInformatics/SEDI_to_PCORnetCDM](https://github.com/AppInformatics/SEDI_to_PCORnetCDM)
 
 
 Related work:
