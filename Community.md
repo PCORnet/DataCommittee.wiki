@@ -1,35 +1,56 @@
+## CDM forum
+  - [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/)
+  - [CDMFORUM](https://github.com/CDMFORUM/CDM-ERRATA) PCORNet CDM forum github organization
+    - [CDM-ERRATA](https://github.com/CDMFORUM/CDM-ERRATA) PCORNet CDM v3.0 errata
+  - [CDM forum interest groups](https://pcornet.imeetcentral.com/networkcollaboration/forum/4064165/) on imeet central
 
-### Code contribution
+### Collaborative Development by PCORNet CDRN / PPRN
 
-Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/):
- - on github:
-   - [hms-dbmi/i2b2-to-PCORNET-CDM](https://github.com/hms-dbmi/i2b2-to-PCORNET-CDM)
-     - not to be confused with [SCILHS i2b2 PCORnet Common Data Model Ontology](https://community.i2b2.org/wiki/display/SCILHS/SCILHS+i2b2+PCORnet+Common+Data+Model+Ontology+Home)
-   - [OHDSI/OMOPV4_PCORNetV1_ETL](https://github.com/OHDSI/OMOPV4_PCORNetV1_ETL)
-   - [AppInformatics/SEDI_to_PCORnetCDM](https://github.com/AppInformatics/SEDI_to_PCORnetCDM)
-   - [PEDSnet/pedsnetcdm_to_pcornetcdm](https://github.com/PEDSnet/pedsnetcdm_to_pcornetcdm)
+(for reference: [pcornet CDRNs](http://pcornet.org/clinical-data-research-networks/))
+
+ - ADVANCE / OCHIN
+ - CAPriCORN / Northwestern
+ - GPC / KUMC
+   - [gpcnetwork/gpc-pcornet-cdm](https://bitbucket.org/gpcnetwork/gpc-pcornet-cdm) (on bitbucket)
+   - [gpcnetwork/bc_qa](https://bitbucket.org/gpcnetwork/bc_qa/) - GPC Breast Cancer Data Quality Reporting (on bitbucket; transitioning to github)
+   - [portaquery](https://bitbucket.org/gpcnetwork/portaquery) -- migrate an query between i2b2 sites
+   - MCW
+     - [MCW_BMI/unstructured-notes-deidentification](https://bitbucket.org/MCW_BMI/unstructured-notes-deidentification)
+   - UNMC
+     - [Epic UserWeb Reports 9000400](https://datahandbook.epic.com/Reports/Details/9000400 ) University of Nebraska's suggestion on scripts for loading Epic Clarity data elements into i2b2
+   - [UTHSCSA-CIRD](https://github.com/UTHSCSA-CIRD/)
+     - [chinotype](https://github.com/UTHSCSA-CIRD/chinotype) - Cohort characterization by finding over and under represented facts
+     - [datafinisher](https://github.com/UTHSCSA-CIRD/datafinisher) - Post-processing DataBuilder output to create a single, flat table representing visits as time-series-- i.e. one row per patient-date and one (or more) column/s per variable
+     - [Rcasematch](https://github.com/UTHSCSA-CIRD/Rcasematch) - Various methods for finding a control cohort given a disease cohort
+ - PORTAL / Kaiser
+ - REACHnet
+ - Mid-South CDRN / Vanderbilt University
+ - PEDSnet / CHOP
    - [https://github.com/chop-dbhi/ ](https://github.com/chop-dbhi/) and more specifically
      - [https://github.com/chop-dbhi/data-models-sqlalchemy](https://github.com/chop-dbhi/data-models-sqlalchemy)
-   - [https://github.com/ufbmi/pcornet_cdm](https://github.com/ufbmi/pcornet_cdm)
-   - [CDM v3.0 errata at https://github.com/CDMFORUM/CDM-ERRATA](https://github.com/CDMFORUM/CDM-ERRATA)
-   - [LHSNet at https://github.com/LHSNet/PCORNet-CDM](https://github.com/LHSNet/PCORNet-CDM)
+   - [PEDSnet/pedsnetcdm_to_pcornetcdm](https://github.com/PEDSnet/pedsnetcdm_to_pcornetcdm)
+ - NYC-CDRN / Cornell
+ - OneFlorida / University of Florida
+   - [ufbmi/pcornet_cdm](https://github.com/ufbmi/pcornet_cdm)
+ - LHSNet / Mayo Clinic
+   - [LHSNet/PCORNet-CDM](https://github.com/LHSNet/PCORNet-CDM)
+ - pSCANNER / UCSD
+ - PaTH / Pittsburgh
+ - SCILHS / Harvard
+     - [SCILHS i2b2 PCORnet Common Data Model Ontology](https://community.i2b2.org/wiki/display/SCILHS/SCILHS+i2b2+PCORnet+Common+Data+Model+Ontology+Home)
+ - PMS_DN
+   - [to-PCORNET-CDM](https://github.com/hms-dbmi/i2b2-to-PCORNET-CDM)
 
- - on bitbucket
-   - [gpcnetwork/gpc-pcornet-cdm](https://bitbucket.org/gpcnetwork/gpc-pcornet-cdm)
+Repositories related to the :
+ - on github:
+   - [OHDSI/OMOPV4_PCORNetV1_ETL](https://github.com/OHDSI/OMOPV4_PCORNetV1_ETL)
+   - [AppInformatics/SEDI_to_PCORnetCDM](https://github.com/AppInformatics/SEDI_to_PCORnetCDM)
 
 
 Related work:
- - [MCW_BMI/unstructured-notes-deidentification](https://bitbucket.org/MCW_BMI/unstructured-notes-deidentification)
- - [gpcnetwork/bc_qa](https://bitbucket.org/gpcnetwork/bc_qa/) - GPC Breast Cancer Data Quality Reporting
- - [https://datahandbook.epic.com/Reports/Details/9000400](https://datahandbook.epic.com/Reports/Details/9000400 ) University of Nebraska's suggestion on scripts posted on Epic's UserWeb for loading Epic Clarity data elements into i2b2
- - [portaquery](https://bitbucket.org/gpcnetwork/portaquery) -- migrate an query between i2b2 sites
  - [DECOY](https://github.com/PCORnet/DECOY) - Data Entrepreneur Clinical Observables Yardstick *toward a clinical equivalent to DeSYN PUF Files'' 
 
-[Clinical Informatics Research Division](https://github.com/UTHSCSA-CIRD/) (GPC site at UT Health Science Center at San Antonio):
- - on github:
-   - [Cohort characterization by finding over and under represented facts](https://github.com/UTHSCSA-CIRD/chinotype)
-   - [Post-processing DataBuilder output to create a single, flat table representing visits as time-series-- i.e. one row per patient-date and one (or more) column/s per variable](https://github.com/UTHSCSA-CIRD/datafinisher)
-   - [Various methods for finding a control cohort given a disease cohort](https://github.com/UTHSCSA-CIRD/Rcasematch)
+
 
  - [Semantic Processing of EHR data for Clinical Research](http://arxiv.org/abs/1511.03036). H. Sun, K. Depraetere, J. De Roo, G. Mels, B. De Vloed, M. Twagirumukiza, D. Colaert. Journal of Biomedical Informatics
    - "It is also possible to further convert data to application semantics and store the converted results in clinical research databases, e.g. i2b2, OMOP, to support different clinical research settings."
@@ -71,9 +92,5 @@ Note efforts toward [CIDR][] collaboration starting July 2012.
     - issue tracking
  3. Document serving - "sharepoint like" - git is a distraction
 
-"forums" and "forums"
-PCORnet forums (periodic meetings)
-  - CDM forum
-    - [CDM forum interest groups](https://pcornet.imeetcentral.com/networkcollaboration/forum/4064165/)
   - DRN-OC forum
   - research and DRN forum
