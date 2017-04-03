@@ -1,5 +1,5 @@
 
-###Overview
+### Overview
 In collaboration with the PCORnet Coordinating Center (and its Distributed Research Network Operations Center) and the Research Committee Front Door Working Group, a PDC working group will
  1. specify, review, and oversee processes for requesting access to the Distributed Research Network (DRN) query tool; and
  2. monitor and assess the PopMedNet (PMN) Query tool usage. 
@@ -23,5 +23,5 @@ Procedural Metrics:
 Strategic Metrics: 
 - The Data Committee will work collaboratively with the Research Committee and Coordinating Center to develop processes that allow PCORnet to evaluate the strategic impact of the DRN by tying procedural metrics to impactful scientific translations (publications, grants/contracts, other dissemination methods). 
 
-###Scratchpad
+### Scratchpad
 The PCORNet Distributed Research Network should be used efficiently without incurring undue burden to contributors. This WG will create recommendations for approaches and practices that can support this objective.
