@@ -9,9 +9,9 @@ Repositories related to the [PCORnet CDM](http://www.pcornet.org/pcornet-common-
    - [AppInformatics/SEDI_to_PCORnetCDM](https://github.com/AppInformatics/SEDI_to_PCORnetCDM)
    - [PEDSnet/pedsnetcdm_to_pcornetcdm](https://github.com/PEDSnet/pedsnetcdm_to_pcornetcdm)
    - [https://github.com/chop-dbhi/ ](https://github.com/chop-dbhi/) and more specifically
-   - [https://github.com/chop-dbhi/data-models-sqlalchemy](https://github.com/chop-dbhi/data-models-sqlalchemy)
+     - [https://github.com/chop-dbhi/data-models-sqlalchemy](https://github.com/chop-dbhi/data-models-sqlalchemy)
    - [https://github.com/ufbmi/pcornet_cdm](https://github.com/ufbmi/pcornet_cdm)
-   - [CDM v3.0 errata at https://github.com/CDMFORUM/CDM-ERRATA] (https://github.com/CDMFORUM/CDM-ERRATA)
+   - [CDM v3.0 errata at https://github.com/CDMFORUM/CDM-ERRATA](https://github.com/CDMFORUM/CDM-ERRATA)
    - [LHSNet at https://github.com/LHSNet/PCORNet-CDM](https://github.com/LHSNet/PCORNet-CDM)
 
  - on bitbucket
@@ -37,7 +37,7 @@ Related work:
 
 ### Analytics
 
-## #Crossover with CTSA
+### Crossover with CTSA
 
 Note efforts toward [CIDR][] collaboration starting July 2012.
 
