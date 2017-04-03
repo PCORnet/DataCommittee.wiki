@@ -37,7 +37,9 @@
    - [LHSNet/PCORNet-CDM](https://github.com/LHSNet/PCORNet-CDM)
  - pSCANNER / UCSD
  - PaTH / Pittsburgh
+   - [dbmi-pitt](https://github.com/dbmi-pitt) github org
  - SCILHS / Harvard
+     - [scilhs](https://github.com/scilhs) github org
      - [SCILHS i2b2 PCORnet Common Data Model Ontology](https://community.i2b2.org/wiki/display/SCILHS/SCILHS+i2b2+PCORnet+Common+Data+Model+Ontology+Home)
  - PMS_DN
    - [to-PCORNET-CDM](https://github.com/hms-dbmi/i2b2-to-PCORNET-CDM)
