@@ -10,8 +10,6 @@
      - earlier work: [gpcnetwork/gpc-pcornet-cdm](https://bitbucket.org/gpcnetwork/gpc-pcornet-cdm) (on bitbucket)
      - supporting tool:
        - [portaquery](https://bitbucket.org/gpcnetwork/portaquery) -- migrate an query between i2b2 sites
-   - MCW
-     - [MCW_BMI/unstructured-notes-deidentification](https://bitbucket.org/MCW_BMI/unstructured-notes-deidentification)
    - UNMC
      - [Epic UserWeb Reports 9000400](https://datahandbook.epic.com/Reports/Details/9000400 ) University of Nebraska's suggestion on scripts for loading Epic Clarity data elements into i2b2
  - PORTAL / Kaiser
@@ -37,6 +35,11 @@
    - [to-PCORNET-CDM](https://github.com/hms-dbmi/i2b2-to-PCORNET-CDM)
  - SEDI
    - [AppInformatics/SEDI_to_PCORnetCDM](https://github.com/AppInformatics/SEDI_to_PCORnetCDM)
+
+## De-identification of unstructured text notes
+
+   - MCW
+     - [MCW_BMI/unstructured-notes-deidentification](https://bitbucket.org/MCW_BMI/unstructured-notes-deidentification)
 
 ## Analytics
 
