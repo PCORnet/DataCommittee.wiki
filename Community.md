@@ -1,10 +1,4 @@
-## CDM forum
-  - [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/)
-  - [CDMFORUM](https://github.com/CDMFORUM/CDM-ERRATA) PCORNet CDM forum github organization
-    - [CDM-ERRATA](https://github.com/CDMFORUM/CDM-ERRATA) PCORNet CDM v3.0 errata
-  - [CDM forum interest groups](https://pcornet.imeetcentral.com/networkcollaboration/forum/4064165/) on imeet central
-
-### Data Infrastructure Collaborative Development by PCORNet CDRN / PPRN
+## Data Infrastructure Collaborative Development by PCORNet CDRN / PPRN
 
 (for reference: [pcornet CDRNs](http://pcornet.org/clinical-data-research-networks/), [pcornet PPRNs](http://pcornet.org/patient-powered-research-networks/))
 
@@ -56,6 +50,12 @@
 ## Synthetic data lab
 
  - [DECOY](https://github.com/PCORnet/DECOY) - Data Entrepreneur Clinical Observables Yardstick *toward a clinical equivalent to DeSYN PUF Files'' 
+
+## CDM forum
+  - [PCORnet CDM](http://www.pcornet.org/pcornet-common-data-model/)
+  - [CDMFORUM](https://github.com/CDMFORUM/CDM-ERRATA) PCORNet CDM forum github organization
+    - [CDM-ERRATA](https://github.com/CDMFORUM/CDM-ERRATA) PCORNet CDM v3.0 errata
+  - [CDM forum interest groups](https://pcornet.imeetcentral.com/networkcollaboration/forum/4064165/) on imeet central
 
 ## Crossover with CTSA
 
