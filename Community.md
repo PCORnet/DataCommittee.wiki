@@ -44,12 +44,6 @@
  - SEDI
    - [AppInformatics/SEDI_to_PCORnetCDM](https://github.com/AppInformatics/SEDI_to_PCORnetCDM)
 
-## Related work
-
- - [Semantic Processing of EHR data for Clinical Research](http://arxiv.org/abs/1511.03036). H. Sun, K. Depraetere, J. De Roo, G. Mels, B. De Vloed, M. Twagirumukiza, D. Colaert. Journal of Biomedical Informatics
-   - "It is also possible to further convert data to application semantics and store the converted results in clinical research databases, e.g. i2b2, OMOP, to support different clinical research settings."
-   - see also [SALUS](http://www.salusproject.eu/), Scalable, Standard based Interoperability Framework for Sustainable Proactive Post Market Safety Studies
-
 ## Analytics
 
  - GPC
@@ -69,33 +63,4 @@ Note efforts toward [CIDR][] collaboration starting July 2012.
 
 [CIDR]: http://clinfowiki.org/wiki/index.php/CIDR
 
-## Misc (todo: organize)
 
-  - [StoryTellingAndTestCases](https://informatics.gpcnetwork.org/trac/Project/wiki/StoryTellingAndTestCases)
-*see also [ModelMashUp](https://informatics.gpcnetwork.org/trac/Project/wiki/ModelMashUp)*
-
-  - liaisons?
-    - NLM Value Set Authority Center?
-      - UMLS?
-    - CTSA, ACTS?
-    - ODHSI?
-  - architecture: OWL? schema.org?
-    - relevant research: [Jos D. and co 2015 JBMI](http://www.j-biomed-inform.com/article/S1532-0464%2815%2900231-2/abstract)
-
-
-### @@ call notes
-
-@dckc, @rusincovitch, ...
-
- 1. Intake - questions and requests (to the PCORnet data committee)
-    - forums? a la OHDSI forums?
-    - behond data committe: [CDM errata issue tracker](https://github.com/CDMFORUM/CDM-ERRATA/issues)
- 2. Developer support - PCORnet developer community... ETL code... best in git; github is dominant open source community, but alternative such as gitlab, bitbucket can be ok, provided they are
-    - public
-      - password-protected stuff can be useful, though the friction
-    - version history
-    - issue tracking
- 3. Document serving - "sharepoint like" - git is a distraction
-
-  - DRN-OC forum
-  - research and DRN forum
